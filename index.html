@@ -152,6 +152,19 @@ h1 span {
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
+<!-- Google Ads Tracking -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18586376971"></script>
+
+<script>
+window.dataLayer = window.dataLayer || [];
+
+function gtag() {
+    dataLayer.push(arguments);
+}
+
+gtag('js', new Date());
+gtag('config', 'AW-18586376971');
+</script>
 </head>
 
 <body>
@@ -168,7 +181,16 @@ h1 span {
 
 <br>
 
-<a class="cta" id="whatsappBtn" href="#" target="_blank">
+<a class="cta" id="whatsappBtn" href="#" target="_blank" 
+href="https://wa.me/919939491941?text=I%20WANT%20ID%20HERE.."
+onclick="if (typeof gtag === 'function') {
+        gtag('event', 'conversion', {
+            'send_to': 'AW-18586376971/AL34CJbqtMcdEIu21p5F',
+            'value': 1.0,
+            'currency': 'INR'
+        });
+    }"
+>
 CLICK TO CHAT
 </a>
 
